@@ -1,0 +1,1 @@
+Our mission is to provide an opportunity for any Freenomer to improve their leadership, communication, and presentation skills by offering membership in a corporate [Toastmasters](https://www.toastmasters.org/about/all-about-toastmasters) Club.
